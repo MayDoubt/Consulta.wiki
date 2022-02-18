@@ -1,3 +1,3 @@
 Welcome to the Consulta wiki!
 
-* Estructura de datos
+* ##  Estructura de datos

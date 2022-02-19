@@ -5,31 +5,30 @@ Los datos del registro serán:
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-| 0.  | IdCliente | posición del ArrayList |
-| 1.  | DniCliente | String |
-| 2.  | Nombre | String |
-| 3.  | Apellidos | String |
-| 4.  | Especialidad | int |
+|  posición ArrayList | IdCliente | int |
+| 0.  | DniCliente | String |
+| 1.  | Nombre | String |
+| 2.  | Apellidos | String |
+| 3.  | Especialidad | int |
 
 Registro de Especialistas
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-| 0.  | IdEspecilista | posición del array |
-| 2.  | Nombre | String |
-| 3.  | Apellidos | String |
-| 4.  | Especialidad1 | int |
-| 4.  | Especialidad2 | int |
+| posición ArrayList  | IdEspecilista | int |
+| 0.  | Nombre | String |
+| 1.  | Apellidos | String |
+| 2.  | Especialidad1 | int |
+| 3.  | Especialidad2 | int |
 | 4.  | porcentajeBeneficios | int |
 
 Registro de visitas
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-
-| 0.  | IdEspecilista | int |
-| 2.  | Nombre | String |
-| 3.  | Apellidos | String |
-| 4.  | Especialidad1 | int |
-| 4.  | Especialidad2 | int |
+| Posición ArrayList  | IdEspecilista | int |
+| 0.  | Nombre | String |
+| 1.  | Apellidos | String |
+| 2.  | Especialidad1 | int |
+| 3.  | Especialidad2 | int |
 | 4.  | porcentajeBeneficios | int |

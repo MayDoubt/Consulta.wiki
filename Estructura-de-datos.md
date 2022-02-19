@@ -10,4 +10,3 @@ Los datos del registro serán:
 | 2.  | Nombre | String |
 | 3.  | Apellidos | String |
 | 4.  | Especialidad | int |
-| 6.  | GastoAcumulado | double |

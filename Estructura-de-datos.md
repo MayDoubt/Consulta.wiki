@@ -24,7 +24,6 @@ Los datos del registro serán:
 | 1.  | Apellidos | String |
 | 2.  | Especialidad1 | int |
 | 3.  | Especialidad2 | int |
-| 4.  | porcentajeBeneficios | int |
 
 
 **3. Registro de visitas**

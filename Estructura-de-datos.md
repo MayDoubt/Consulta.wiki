@@ -4,12 +4,13 @@
 
 * Utilizaremos un ArrayList de ArrayList debido a que no conocemos el volumen de clientes ni los datos de los clientes son homogéneos.
 Los datos del registro serán:
-| Registro de Clientes |
-| ------------- | ------------- |
+
+Registro de Clientes 
 | Position | Campo | Tipo de dato |
-| 0.  | IdCliente | int
-| Contenido de la celda  | Contenido de la celda  |
-1. IdCliente - Tipo int
+| ------------- | ------------- | ------------- |
+| 0.  | IdCliente | int |
+| 1.  | DniCliente | String |
+
 2. DniCliente - Tipo String
 3. Nombre - Tipo String
 4. Apellidos - Tipo String

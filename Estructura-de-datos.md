@@ -1,4 +1,4 @@
-**1. Registro de clientes**
+** 1. Registro de clientes**
 
 Utilizaremos un ArrayList de ArrayList debido a que no conocemos el volumen de clientes ni los datos de los clientes son homogéneos.
 Los datos del registro serán:
@@ -11,7 +11,7 @@ Los datos del registro serán:
 | 2.  | Apellidos | String |
 | 3.  | Especialidad | int |
 
-**Registro de Especialistas**
+** 2. Registro de Especialistas**
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
@@ -22,7 +22,7 @@ Los datos del registro serán:
 | 3.  | Especialidad2 | int |
 | 4.  | porcentajeBeneficios | int |
 
-**Registro de visitas**
+** 3. Registro de visitas**
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |

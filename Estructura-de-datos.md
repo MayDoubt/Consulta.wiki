@@ -27,7 +27,7 @@ Los datos del registro serán:
 **2. Registro de Especialistas**
 
 
-Utilizaremos un **Array de Array** debido a que conocemos el volumen de especialistas pero si los datos de los mismo que no son homogéneos.
+Utilizaremos un **Array de ArrayList** debido a que conocemos el volumen de especialistas pero los datos de los mismos no son homogéneos.
 Los datos del registro serán:
 
 

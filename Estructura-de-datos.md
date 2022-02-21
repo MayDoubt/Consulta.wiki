@@ -10,17 +10,17 @@ Trabajaremos con la fecha inicial de tipo _LocalDate_ y haremos cálculos en ent
 **1. Registro de clientes**
 
 
-Utilizaremos un **ArrayList de ArrayList** debido a que no conocemos el volumen de clientes ni los datos de los clientes son homogéneos.
+Utilizaremos un **ArrayList de Arrays** debido a que no conocemos el volumen de clientes pero los datos de los clientes son homogéneos.
 Los datos del registro serán:
 
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-|  posición ArrayList | IdCliente | int |
+|  posición ArrayList | IdCliente | puntero |
 | 0.  | DniCliente | String |
 | 1.  | Nombre | String |
 | 2.  | Apellidos | String |
-| 3.  | Especialidad | int |
+| 3.  | Especialidad | String |
 
 
 **2. Registro de Especialistas**
@@ -32,7 +32,7 @@ Los datos del registro serán:
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-| posición ArrayList  | IdEspecilista | int |
+| posición ArrayList  | IdEspecilista | puntero |
 | 0.  | Nombre | String |
 | 1.  | Apellidos | String |
 | 2.  | Especialidad1 | int |
@@ -48,7 +48,7 @@ Los datos del registro serán:
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-| Posición ArrayList  | IdVisita | int |
+| Posición ArrayList  | IdVisita | puntero |
 | 0.  | IdCliente | int |
 | 1.  | IdEspecialista | int |
 | 2.  | especialidad | int |
@@ -65,10 +65,10 @@ Hay un cierto número de variables de las que generamos los datos y de las que a
 
 |  | Campo | Tipo de dato | Descripción |
 | ------------- | ------------- | ------------- | ------------- |
-| 1.  | nEspecialistas | int | Número de especialistas, fijo por el ejercicio pero susceptible de cambio |
-| 2.  | listaEspecialidad | String[] | Con dos valores prefijados pero que igualmente es susceptible a un cambio |
-| 3.  | listaTarifas | double[] | Con dos valores prefijados pero que igualmente es susceptible a un cambio |
-| 4.  | listaDni | ArrayList <String> | Variable para la generación de clientes y la que va a indicar si se trata del
-| 5.  | tarifa | int |
-| 6.  | tipoVisita | int |
-| 7.  | fecha | int |
+| 1.  | nEspecialistas | int | Número de especialistas, fijo por el ejercicio pero susceptible de cambio futuro |
+| 2.  | listaEspecialidad | String[] | Con dos valores prefijados pero que igualmente es susceptible a un cambio futuro |
+| 3.  | listaMetodoPago | String[] | Con tres valores prefijados pero que igualmente es susceptible a un cambio futuro |
+| 4.  | listaTarifas | double[] | Con dos valores prefijados pero que igualmente es susceptible a un cambio futuro |
+| 5.  | listaDni | ArrayList <String> | Variable para la generación de clientes que será identificador del mismo |
+| 6.  | listaClientes | ArrayList<String[]> | Bolsa de clientes generados de los cuales se generaran las visitas y se irán creando en el registroClientes |
+

@@ -1,10 +1,10 @@
-# Control de la fecha
+## Control de la fecha
 
 
 Trabajaremos con la fecha inicial de tipo _LocalDate_ y haremos cálculos en enteros conforme a dicha fecha con un método especifico para ello _generarDia()_ con el cual consultaremos en el **registro de visitas**.
 
 
-# Registros
+## Registros
 
 
 **1. Registro de clientes**
@@ -57,7 +57,7 @@ Los datos del registro serán:
 | 5.  | fecha | int |
 
 
-# Variables de generación
+## Variables de generación
 
 
 Hay un cierto número de variables de las que generamos los datos y de las que apuntamos con los índices para no cargar innecesariamente los registros.

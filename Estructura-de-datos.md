@@ -10,7 +10,7 @@ Trabajaremos con la fecha inicial de tipo _LocalDate_ y haremos cálculos en ent
 **1. Registro de clientes**
 
 
-Utilizaremos un **ArrayList de Arrays** debido a que no conocemos el volumen de clientes pero los datos de los clientes son homogéneos.
+Utilizaremos un **ArrayList de ArrayList** debido a que no conocemos el volumen de clientes ni los datos de los clientes son homogéneos.
 Los datos del registro serán:
 
 
@@ -20,19 +20,20 @@ Los datos del registro serán:
 | 0.  | DniCliente | String |
 | 1.  | Nombre | String |
 | 2.  | Apellidos | String |
-| 3.  | Especialidad | String |
+| 3.  | Especialidad | int |
+| 4.  | idEspecialista | int |
 
 
 **2. Registro de Especialistas**
 
 
-Utilizaremos un **Array de ArrayList** debido a que conocemos el volumen de especialistas pero si los datos de los mismo que no son homogéneos.
+Utilizaremos un **Array de Array** debido a que conocemos el volumen de especialistas pero si los datos de los mismo que no son homogéneos.
 Los datos del registro serán:
 
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
-| posición ArrayList  | IdEspecilista | puntero |
+| posición Array  | IdEspecilista | puntero |
 | 0.  | Nombre | String |
 | 1.  | Apellidos | String |
 | 2.  | Especialidad1 | int |

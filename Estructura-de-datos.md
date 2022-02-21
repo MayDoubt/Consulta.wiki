@@ -3,13 +3,16 @@
 
 Trabajaremos con la fecha inicial de tipo _LocalDate_ y haremos cálculos en enteros conforme a dicha fecha con un método especifico para ello _generarDia()_ con el cual consultaremos en el **registro de visitas**.
 
+
 # Registros
 
 
 **1. Registro de clientes**
 
+
 Utilizaremos un **ArrayList de ArrayList** debido a que no conocemos el volumen de clientes ni los datos de los clientes son homogéneos.
 Los datos del registro serán:
+
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
@@ -22,8 +25,10 @@ Los datos del registro serán:
 
 **2. Registro de Especialistas**
 
+
 Utilizaremos un **Array de ArrayList** debido a que conocemos el volumen de especialistas pero si los datos de los mismo que no son homogéneos.
 Los datos del registro serán:
+
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
@@ -36,8 +41,10 @@ Los datos del registro serán:
 
 **3. Registro de visitas**
 
+
 Utilizaremos un **ArrayList de Array** debido a que no conocemos el volumen de visitas pero los datos si serán fijos y homogéneos.
 Los datos del registro serán:
+
 
 | Position | Campo | Tipo de dato |
 | ------------- | ------------- | ------------- |
@@ -49,10 +56,12 @@ Los datos del registro serán:
 | 4.  | tipoVisita | int |
 | 5.  | fecha | int |
 
+
 # Variables de generación
 
 
 Hay un cierto número de variables de las que generamos los datos y de las que apuntamos con los índices para no cargar innecesariamente los registros.
+
 
 |  | Campo | Tipo de dato | Descripción |
 | ------------- | ------------- | ------------- | ------------- |
